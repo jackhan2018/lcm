@@ -1,0 +1,45 @@
+{
+  "name": "skill-creator",
+  "version": "1.0.0",
+  "description": "Guide for creating effective skills",
+  "contextType": "skills",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "description": "SKILL",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/SKILL.md"
+    },
+    {
+      "path": "references/output-patterns.md",
+      "description": "Output Patterns",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/references/output-patterns.md"
+    },
+    {
+      "path": "references/workflows.md",
+      "description": "Workflows",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/references/workflows.md"
+    },
+    {
+      "path": "scripts/init_skill.py",
+      "description": "Init Skill",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/scripts/init_skill.py"
+    },
+    {
+      "path": "scripts/package_skill.py",
+      "description": "Package Skill",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/scripts/package_skill.py"
+    },
+    {
+      "path": "scripts/quick_validate.py",
+      "description": "Quick Validate",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/skill-creator/scripts/quick_validate.py"
+    }
+  ],
+  "links": [
+    {
+      "dir": ".",
+      "target": "skill-creator"
+    }
+  ],
+  "registryUrl": "http://mit.infra.mi.com/lcm/registry.jsonc"
+}

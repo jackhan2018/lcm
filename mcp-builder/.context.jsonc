@@ -1,0 +1,60 @@
+{
+  "name": "mcp-builder",
+  "version": "1.0.0",
+  "description": "Guide for creating high-quality MCP servers",
+  "contextType": "skills",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "description": "SKILL",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/SKILL.md"
+    },
+    {
+      "path": "reference/evaluation.md",
+      "description": "Evaluation",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/reference/evaluation.md"
+    },
+    {
+      "path": "reference/mcp_best_practices.md",
+      "description": "Mcp Best Practices",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/reference/mcp_best_practices.md"
+    },
+    {
+      "path": "reference/node_mcp_server.md",
+      "description": "Node Mcp Server",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/reference/node_mcp_server.md"
+    },
+    {
+      "path": "reference/python_mcp_server.md",
+      "description": "Python Mcp Server",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/reference/python_mcp_server.md"
+    },
+    {
+      "path": "scripts/connections.py",
+      "description": "Connections",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/scripts/connections.py"
+    },
+    {
+      "path": "scripts/evaluation.py",
+      "description": "Evaluation",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/scripts/evaluation.py"
+    },
+    {
+      "path": "scripts/example_evaluation.xml",
+      "description": "Example Evaluation",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/scripts/example_evaluation.xml"
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "description": "Requirements",
+      "downloadUrl": "http://mit.infra.mi.com/lcm/skills/mcp-builder/scripts/requirements.txt"
+    }
+  ],
+  "links": [
+    {
+      "dir": ".",
+      "target": "mcp-builder"
+    }
+  ],
+  "registryUrl": "http://mit.infra.mi.com/lcm/registry.jsonc"
+}
